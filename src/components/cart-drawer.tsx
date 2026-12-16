@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { ProductImage } from "@/components/product-image";
 import { useEffect, useId } from "react";
 import { createPortal } from "react-dom";
 import { useCart, type CartLine } from "@/context/cart-context";
@@ -27,11 +27,11 @@ function CartLineRow({
         onClick={onNavigate}
         className="relative h-20 w-20 shrink-0 overflow-hidden rounded-md bg-mintx-canvas"
       >
-        <Image
+        <ProductImage
           src={line.product.image}
           alt=""
-          fill
           className="object-contain p-2"
+          sizes="80px"
         />
       </Link>
       <div className="min-w-0 flex-1 text-sm">

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { ProductImage } from "@/components/product-image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProductPurchase } from "@/components/product-purchase";
@@ -50,10 +50,9 @@ export default async function ProductPage({
 
       <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
         <div className="bg-mintx-surface-elevated border border-mintx-border-subtle aspect-square relative rounded-lg overflow-hidden">
-          <Image
+          <ProductImage
             src={product.image}
             alt={`${product.brand} ${product.name}`}
-            fill
             className="object-contain p-10"
             priority
             sizes="(max-width: 1024px) 100vw, 50vw"

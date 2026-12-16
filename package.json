@@ -9,7 +9,8 @@
     "lint": "eslint",
     "catalog:pull-sneakers": "bash scripts/pull-sneakers-drive.sh",
     "catalog:import-sneakers": "node scripts/import-sneakers-stock.mjs",
-    "catalog:check": "node scripts/check-catalog.mjs"
+    "catalog:check": "node scripts/check-catalog.mjs",
+    "catalog:fix-images": "node scripts/fix-dead-product-images.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
