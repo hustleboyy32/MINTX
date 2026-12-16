@@ -1,26 +1,145 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../../design/tokens.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-mintx-black: var(--mintx-black);
+  --color-mintx-black-soft: var(--mintx-black-soft);
+  --color-mintx-white: var(--mintx-white);
+  --color-mintx-canvas: var(--mintx-canvas);
+  --color-mintx-canvas-muted: var(--mintx-canvas-muted);
+  --color-mintx-accent: var(--mintx-accent);
+  --color-mintx-accent-bright: var(--mintx-accent-bright);
+  --color-mintx-accent-hover: var(--mintx-accent-hover);
+  --color-mintx-accent-muted: var(--mintx-accent-muted);
+  --color-mintx-text-muted: var(--mintx-text-muted);
+  --color-mintx-surface-elevated: var(--mintx-surface-elevated);
+  --color-mintx-border-subtle: var(--mintx-border-subtle);
+  --font-sans: var(--font-geist-sans), system-ui, "Helvetica Neue", Helvetica,
+    Arial, sans-serif;
+  --font-family-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+    serif;
+  --radius-mintx: 8px;
+  --radius-mintx-sm: 6px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--mintx-surface-page);
+  color: var(--mintx-text-primary);
+  font-family: var(--font-sans);
+}
+
+.promo-marquee-track {
+  --marquee-copies: 2;
+  display: flex;
+  gap: 0;
+  animation: promo-marquee var(--marquee-duration, 28s) linear infinite;
+  will-change: transform;
+}
+
+.promo-marquee-static {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-marquee-track {
+    display: none;
+  }
+
+  .promo-marquee-static {
+    display: block;
+  }
+}
+
+@keyframes promo-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(calc(-100% / var(--marquee-copies)), 0, 0);
+  }
+}
+
+@keyframes slideInCart {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Transición de ruta — blur + acento mint */
+.mintx-route-veil {
+  opacity: 0;
+  backdrop-filter: blur(0);
+  -webkit-backdrop-filter: blur(0);
+  background: radial-gradient(
+    ellipse 120% 80% at 50% 35%,
+    color-mix(in srgb, var(--mintx-accent) 18%, transparent),
+    color-mix(in srgb, var(--mintx-black) 42%, transparent) 55%,
+    color-mix(in srgb, var(--mintx-black) 55%, transparent)
+  );
+  transition:
+    opacity 0.38s cubic-bezier(0.4, 0, 0.2, 1),
+    backdrop-filter 0.45s ease,
+    -webkit-backdrop-filter 0.45s ease;
+}
+
+.mintx-route-veil--on {
+  opacity: 1;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.mintx-route-veil--exit {
+  opacity: 0;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transition-duration: 0.62s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mintx-route-content--leaving {
+  opacity: 0.55;
+  filter: blur(5px);
+  transform: scale(0.994);
+  transition:
+    opacity 0.32s ease-in,
+    filter 0.38s ease-in,
+    transform 0.38s ease-in;
+}
+
+.mintx-route-content--entering {
+  animation: mintx-route-in 0.56s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes mintx-route-in {
+  from {
+    opacity: 0;
+    filter: blur(14px);
+    transform: translateY(10px);
+  }
+  55% {
+    opacity: 1;
+    filter: blur(3px);
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mintx-route-veil,
+  .mintx-route-content--leaving,
+  .mintx-route-content--entering {
+    animation: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
 }

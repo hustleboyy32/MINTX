@@ -1,0 +1,48 @@
+/**
+ * MINTX — design tokens (StockX-style UI + mint accent palette)
+ * import en globals.css → var(--mintx-accent)
+ */
+
+:root {
+  /* Primarios */
+  --mintx-black: #0a0a0a;
+  --mintx-black-soft: #1c1c1c;
+  --mintx-white: #f9f6ef;
+  --mintx-canvas: #dddddc;
+  --mintx-canvas-muted: #c4c4c3;
+
+  /* Acento — mint / verde neón */
+  --mintx-accent: #75ec97;
+  --mintx-accent-bright: #bff8d3;
+  --mintx-accent-hover: #5ad982;
+  --mintx-accent-muted: #4a9f65;
+
+  /* Texto */
+  --mintx-text-primary: var(--mintx-black);
+  --mintx-text-inverse: var(--mintx-white);
+  --mintx-text-muted: #5c5c5c;
+  --mintx-text-on-accent: var(--mintx-black);
+
+  /* Superficies */
+  --mintx-surface-page: var(--mintx-canvas);
+  --mintx-surface-elevated: var(--mintx-white);
+  --mintx-surface-inverse: var(--mintx-black);
+
+  /* Bordes */
+  --mintx-border: var(--mintx-black);
+  --mintx-border-subtle: #b8b8b7;
+
+  /* E-commerce */
+  --mintx-cta-bg: var(--mintx-black);
+  --mintx-cta-text: var(--mintx-accent);
+  --mintx-cta-bg-alt: var(--mintx-accent);
+  --mintx-cta-text-alt: var(--mintx-black);
+  --mintx-badge-stock: var(--mintx-accent);
+  --mintx-price: var(--mintx-black);
+
+  /* Tipografía (referencia — usar en Tailwind/next/font) */
+  --mintx-font-display: system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mintx-radius: 8px;
+  --mintx-radius-sm: 6px;
+  --mintx-radius-bubble: 28px;
+}

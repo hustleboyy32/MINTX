@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="MINTX">
+  <rect width="180" height="180" rx="40" fill="#0A0A0A"/>
+  <path
+    fill="none"
+    stroke="#75EC97"
+    stroke-width="18"
+    stroke-linecap="round"
+    d="M52 52 128 128M128 52 52 128"
+  />
+</svg>

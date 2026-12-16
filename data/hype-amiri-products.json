@@ -1,0 +1,1825 @@
+[
+  {
+    "slug": "amiri-distressed-arts-district-hoodie-black",
+    "name": "DISTRESSED ARTS DISTRICT HOODIE BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/fapzl1xx927aqcpotwqb.png",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-art-district-jeans-black",
+    "name": "ART DISTRICT JEANS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 750.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/bbfkahhscj8103vvy8dv_3d8edd23-4ee0-4ba1-926b-adb238aa92a1.png",
+    "sizes": [
+      "31",
+      "32",
+      "33",
+      "34"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-distressed-logo-t-shirt-black",
+    "name": "DISTRESSED LOGO T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 250.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/dqscyrtizrzujizk1gks_21ef2458-249f-4cf3-a8ae-c4e4388b9f1a.png",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-hollywood-horse-printed-t-shirt-black",
+    "name": "HOLLYWOOD HORSE PRINTED T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/zjgjmppdfbucp4khbxci.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-smoke-crystal-t-shirt-black",
+    "name": "SMOKE CRYSTAL T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/y9hlcvmjgwsw7thl3mfl_c27a3d1c-abc6-4e08-b635-fcd900a69a1c.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-for-the-world-t-shirt-white",
+    "name": "FOR THE WORLD T-SHIRT WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/oiqtkw3p8nr9mceqtww8.png",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-chateau-crest-logo-oversized-t-shirt-ivory",
+    "name": "CHATEAU CREST LOGO OVERSIZED T-SHIRT IVORY",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/hrcpvqj185nldozgfqwd.png",
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-and-blue-crystal-staggered-logo-hoodie",
+    "name": "CRYSTAL STAGGERED LOGO HOODIE BLACK BLUE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 750.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ntxqubnepum0ibpetnqc.png",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-watercolor-ma-bar-logo-shorts-black",
+    "name": "BLACK & WATERCOLOR MA BAR LOGO SHORTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/zs9mu5wforuik7qanomd.png",
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-spirit-logo-hat-black-cream",
+    "name": "MA SPIRIT LOGO HAT BLACK CREAM",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 380.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ukgvipjmt3wbnwlisapy.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-sports-applique-star-track-pants-black-red",
+    "name": "SPORT APPLIQUE STAR TRACK PANTS BLACK RED",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ut0bpxgkovdenxxhm8dn.png",
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-1-white-red-sneakers",
+    "name": "MA-1 WHITE RED",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/t5kgzvevlbh29onymrni.png",
+    "sizes": [
+      "40",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-x-wes-lang-solar-kings-tee-white",
+    "name": "X WES LANG SOLAR KINGS T-SHIRT WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 300.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/g5icz4vl58zdlqpioism.webp",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-white-red-staggered-logo-trucker-hat",
+    "name": "WHITE & RED STAGGERED LOGO TRUCKER HAT",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/usnsujmz7kjxazlobt1y_867165b8-53c7-4928-aff5-d1a8140562d6.jpg",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-bandana-cotton-shorts-black",
+    "name": "BANDANA COTTON SHORTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/iltcyhjahokc5pr0ivcl_3a377ba0-d47d-45ad-9ca6-e45a2db23e73.jpg",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-brown-baroque-logo-dad-cap",
+    "name": "BROWN BAROQUE LOGO DAD CAP",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/v0fax1zljncyompakq77_f2bf68f3-27d9-4e4c-a685-0d3b69c77b3f.jpg",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-hollywood-shotgun-t-shirt-white",
+    "name": "HOLLYWOOD SHOTGUN T-SHIRT WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/thwsv9qb7gvf3nitbems_4a071ec7-f150-4e8d-a1b8-90c9fd36daa3.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-bandana-card-holder-leather-brown",
+    "name": "BANDANA CARD HOLDER LEATHER BROWN",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Accesories",
+    "priceUsd": 280.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/fiuehhu86w3nfb8kzhdm_ca9ba7a4-b968-47f6-be4f-1746df70969c.webp",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-bandana-card-holder-leather-black",
+    "name": "BANDANA CARD HOLDER LEATHER BLACK",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Accesories",
+    "priceUsd": 280.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/jwcwmdssecitjyzrhf7i_a445e3ca-5b9d-4245-88bd-be0145446294.webp",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-core-logo-polo-white",
+    "name": "MA CORE LOGO POLO WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/grcebf6vr6c4mpbntxus_50e77896-d386-4b64-bdd2-c930bb41ef5e.png",
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-hollywood-lightweight-skate-t-shirt",
+    "name": "HOLLYWOOD LIGHTWEIGHT SKATE T-SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 420.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/hvu9ygh0agyfqdrbktuf.png",
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-quad-bandana-t-shirt-brown",
+    "name": "MA QUAD BANDANA T-SHIRT BROWN",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 420.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/cri4082ztm2v6uo6dtcy_b7ed8855-b91c-4e13-8efd-6b25fddc2a9c.jpg",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-quad-repaired-straight-jeans-indigo",
+    "name": "MA QUAD REPAIRED STRAIGHT JEANS INDIGO",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 750.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/xdliuldjnlrmhgjsz5ll.png",
+    "sizes": [
+      "32"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-logo-crystal-embellished-cotton-t-shirt-black",
+    "name": "LOGO CRYSTAL EMBELLISHED COTTON T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/vknzuy5hdsxaa8hagsty.png",
+    "sizes": [
+      "S",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-paradise-airbrush-crewneck-black",
+    "name": "PARADISE AIRBRUSH CREWNECK BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/p9kjmwt0hmnunvte6v5j.png",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-eagle-flames-zip-up-washed-black",
+    "name": "EAGLE FLAMES ZIP UP WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/jogfd4ynjlujxhuezvzk.png",
+    "sizes": [
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-flames-ma-t-shirt-washed-black",
+    "name": "FLAMES MA T-SHIRT WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/puleqpnwdqschxdgs86r.webp",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": true,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-crystal-chateau-script-t-shirt",
+    "name": "CRYSTAL CHATEAU SCRIPT T-SHIRT WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/fornkmrt3iu3yghgraxg.png",
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-paradise-embroidered-camera-bag-black",
+    "name": "PARADISE EMBROIDERED CAMERA BAG BLACK",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Bolsos",
+    "priceUsd": 650.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/vcit6mtzcsedorwulcth.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-sporty-camera-bag-black",
+    "name": "SPORTY CAMERA BAG BLACK",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Bolsos",
+    "priceUsd": 650.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/snfnfm8guffomy7viapb.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-bleach-embroidered-hoodie-washed-black",
+    "name": "BLEACH EMBROIDERED HOODIE WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/y3goq81xztvfooruqqbm.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-carpenter-pants-black",
+    "name": "CARPENTER PANTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/d8ntmiabkdwvakxtdu9x.png",
+    "sizes": [
+      "36"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-arts-district-straight-leg-jeans-black",
+    "name": "ARTS DISTRICT STRAIGHT-LEG JEANS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/pmc6wdu8eye5hhg4z2p9.png",
+    "sizes": [
+      "34"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-flocked-ma-trucker-jacket-beige",
+    "name": "FLOCKED MA TRUCKER JACKET BEIGE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 900.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/awjea3u2kwzc50ycppau.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-swim-trunk-black",
+    "name": "MA LOGO SWIM TRUNK BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/xuoze7grsqlyiu80paws.png",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-sunny-place-t-shirt-washed-black",
+    "name": "SUNNY PLACE T-SHIRT WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/nwyysojs1lixdemboaeu.png",
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-pool-slides-black",
+    "name": "MA LOGO POOL SLIDES BLACK",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Slides",
+    "priceUsd": 380.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/u3equ6ec05ihq9msj9kg.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-clog-beige-suede",
+    "name": "MA CLOG BEIGE SUEDE",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Slides",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/quva9gwgpbmtn5v2u9fh.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-staggered-hoodie-light-blue",
+    "name": "STAGGERED HOODIE LIGHT BLUE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/bqdwtb56pzlbzycmxxct.jpg",
+    "sizes": [
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-groovy-t-shirt-washed-black",
+    "name": "GROOVY T-SHIRT WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 420.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/kxw0fbo4fea4kk1p25xs_3a5a6ada-a8df-4c8d-b2b3-37071b4579b0.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-sunset-skate-birch-black",
+    "name": "SUNSET SKATE BIRCH BLACK",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 650.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/fiooqe0zoqkiajmgzqjm.png",
+    "sizes": [
+      "41",
+      "42",
+      "43"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-dream-team-hoodie-black",
+    "name": "DREAM TEAM HOODIE BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/vxwfo2qxe3tbp6eympsu.png",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-three-star-trucker-hat-black-yellow",
+    "name": "THREE STAR TRUCKER HAT BLACK YELLOW",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/npc7jrkcyhojbb38yxps.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-brown-white-two-tone-trucker-hat",
+    "name": "BROWN WHITE TWO TONE TRUCKER HAT",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/li5u8qexkojl29bvibzx.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-white-green-two-tone-white-green-ma-logo-trucker-hat",
+    "name": "WHITE & GREEN TWO TONE MA LOGO TRUCKER HAT",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/rmz8iyrc17v66dhtlsno.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-blue-light-blue-ma-logo-trucker-hat-blue",
+    "name": "BLUE & LIGHT BLUE MA LOGO TRUCKER HAT BLUE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/zf9xrl9t1sceot1dalr1.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-white-black-staggered-logo-trucker-hat-white-black",
+    "name": "WHITE & BLACK STAGGERED LOGO TRUCKER HAT",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/js14icqwqzfzntzf6kku.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-white-staggered-logo-hat",
+    "name": "BLACK & WHITE STAGGERED LOGO HAT",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/arudvppxaktpzvyhegih_9327dcac-0df3-4176-b916-8de19c00bf5e.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-staggered-logo-hoodie-alabaster-red",
+    "name": "STAGGERED LOGO HOODIE ALABASTER RED",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/efqnxulgx9v71wh6lr6i.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-starburst-t-shirt-washed-black",
+    "name": "STARBURST T-SHIRT WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/udswwuudqaew3u4frhev.png",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-sunny-california-place-t-shirt-black",
+    "name": "SUNNY CALIFORNIA PLACE T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/satcyk0irhqkptnuglpc.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-smoke-intarsia-sweater-black",
+    "name": "SMOKE INTARSIA SWEATER BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Sweaters",
+    "priceUsd": 650.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/hnz0xdooh9kgpravaomh.png",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-chateau-jacket-black",
+    "name": "MA CHATEAU JACKET BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 1000.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/utohayzwqzqed8rs5gyg.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-hollywood-shotgun-t-shirt-black",
+    "name": "HOLLYWOOD SHOTGUN T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/sddhogmvfvaqxdir8ylo_2e74cd89-83a3-4b42-8bc7-3cf103bdae6a.png",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-paisley-print-shorts-black",
+    "name": "BLACK PAISLEY PRINT SHORTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/tbzfacmyxkaedv131bdn.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-quad-crystal-zip-up-hoodie-black",
+    "name": "MA QUAD CRYSTAL ZIP UP HOODIE BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/vb2racolm0yha1dlstuy.png",
+    "sizes": [
+      "M",
+      "XXL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-drawstring-baggy-jeans-indigo",
+    "name": "DRAWSTRING BAGGY JEANS INDIGO",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 550.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/jhpg7mlnasfe5ovadioq.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-glitter-sunset-skate-sneakers",
+    "name": "BLACK GLITTER SUNSET SKATE SNEAKERS",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ximbpepozibsp6es1pge.png",
+    "sizes": [
+      "41",
+      "44"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-1-alabaster-birch",
+    "name": "MA-1 ALABASTER BIRCH",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 900.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/e6oeva4vldlmldjsjjdt.png",
+    "sizes": [
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-1-vintage-denim-washed-indigo",
+    "name": "MA-1 VINTAGE DENIM WASHED INDIGO",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 900.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/t9hfvn6ehft5qm68mdoi.png",
+    "sizes": [
+      "42",
+      "45"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-trucker-hat-cap-black-green",
+    "name": "MA LOGO TRUCKER HAT CAP BLACK GREEN",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/kygfsrxn3o8ijrjtwrwb.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-three-star-trucker-hat-burgundy-white",
+    "name": "THREE STAR TRUCKER HAT BURGUNDY WHITE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ekupek67esjvjftfykao.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-script-trucker-cap-teal-navy",
+    "name": "SCRIPT TRUCKER CAP TEAL NAVY",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/c1kpcyssuamuodwpmtfx.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-1-white",
+    "name": "MA-1 WHITE",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 900.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/znfrqes4hcpia2uif7sd.png",
+    "sizes": [
+      "41",
+      "42",
+      "44"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-fitted-cap-white",
+    "name": "MA FITTED CAP WHITE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 300.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/oyokezhoes9fmhzf5esn.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-shotgun-embroidery-t-shirt-black",
+    "name": "MA SHOTGUN EMBROIDERY T-SHIRT BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/mgq311lapz7elwclet80.png",
+    "sizes": [
+      "XXL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-arts-district-sweater-alabaster",
+    "name": "ARTS DISTRICT SWEATER ALABASTER",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Sweaters",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ts3jts9vj29bun1evgev.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-crystal-champagne-black-t-shirt",
+    "name": "CRYSTAL CHAMPAGNE BLACK T-SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/googzvcapum6fn8b1d4d.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-black-ma-swirl-crystal-skinny-jeans",
+    "name": "BLACK MA SWIRL CRYSTAL SKINNY JEANS",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/duqiwkneugswzyymufux.png",
+    "sizes": [
+      "33"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-wave-swim-trunk-black-blue",
+    "name": "WAVE SWIM TRUNK BLACK BLUE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/gsst49zjm3fccqiqgdml.png",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-sunset-skate-xo-black-red",
+    "name": "SUNSET SKATE XO BLACK RED",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 650.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ylw0cstlq05qqe3injuw.png",
+    "sizes": [
+      "42"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-chateau-crest-swim-trunks-black",
+    "name": "CHATEAU CREST SWIM TRUNKS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/o57f9tundlfyyqrcuhte.png",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-bandana-basketball-shorts-light-blue",
+    "name": "BANDANA BASKETBALL SHORTS LIGHT BLUE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/r6gyuqtbali1cuq7fm1x.png",
+    "sizes": [
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-trucker-hat-navy-white",
+    "name": "MA LOGO TRUCKER HAT NAVY WHITE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/tnpstnogmbo2uyqq5q8y.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-hat-red-white",
+    "name": "MA LOGO HAT RED WHITE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/iuza8fdbsiqmtscwrvdn.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-trucker-hat-blue-1",
+    "name": "MA LOGO HAT BLUE WHITE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/vs4hiwawnl4recqgzjxo.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-spirit-logo-hat-blue-cream",
+    "name": "MA SPIRIT LOGO HAT BLUE CREAM",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 380.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/t3pock17eknqn1qfml1s.png",
+    "sizes": [
+      "NEW"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-raffia-bandana-camera-bag-alabaster",
+    "name": "RAFFIA BANDANA CAMERA BAG ALABASTER",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Accesories",
+    "priceUsd": 900.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/klnsovec7ipyi5pihfh6.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-always-on-point-track-jacket-black",
+    "name": "ALWAYS ON POINT TRACK JACKET BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/vzxnun55rhx9aw83rmtj.png",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-arts-district-embroidered-logo-indigo-jeans",
+    "name": "ARTS DISTRICT EMBROIDERED LOGO INDIGO JEANS",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 700.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/mczumh142bowzhaxbfbj.png",
+    "sizes": [
+      "30"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-faded-sapphire-pocket-boxy-t-shirt",
+    "name": "FADED SAPPHIRE POCKET BOXY T-SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 420.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/yhjsrm0tzue4kugb7yms.png",
+    "sizes": [
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-staggered-sweatpants-black",
+    "name": "STAGGERED SWEATPANTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/lmdg8k33mjrzl9qer6k9.png",
+    "sizes": [
+      "XS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-vintage-hollywood-crystal-t-shirt-washed-black",
+    "name": "VINTAGE HOLLYWOOD CRYSTAL T-SHIRT WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/a5ywrau5ce2ofcjixmkk.png",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-vintage-crystal-hoodie-washed-grey",
+    "name": "VINTAGE CRYSTAL HOODIE WASHED GREY",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 850.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/hgmq4j5ixwboidcn3xaj.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-distressed-embellished-paint-jacket-black",
+    "name": "DISTRESSED EMBELLISHED PAINT JACKET BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/snxmwrshb6ugucywhdrc.png",
+    "sizes": [
+      "M"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-vintage-wash-pegasus-t-shirt-alabaster",
+    "name": "VINTAGE WASH PEGASUS T-SHIRT ALABASTER",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/b46mstm5cdo9vsdyaafe.png",
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-chateau-california-cream-hat",
+    "name": "CHATEAU CALIFORNIA CREAM HAT",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Hats",
+    "priceUsd": 360.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/wrrib6x3p4zo7ckurgxe.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-staggered-sweatpants-dark-green",
+    "name": "STAGGERED SWEATPANTS DARK GREEN",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/mpw003n6d0m6vy8wy1h7.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-arts-district-baggy-sweatpants-heather-grey",
+    "name": "ARTS DISTRICT BAGGY SWEATPANTS HEATHER GREY",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/iwgczgn66f1jucnd1ynt.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-faded-grey-pocket-box-t-shirt",
+    "name": "FADED GREY POCKET BOX T-SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 380.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/seznnj5otwvja9sxsryp.png",
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-core-logo-hoodie-white",
+    "name": "MA CORE LOGO HOODIE WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/s9hm0uiqmxd3iprsrtkw.png",
+    "sizes": [
+      "XXL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-airbrush-rhinestones-resort-club-t-shirt-white",
+    "name": "AIRBRUSH RHINESTONES RESORT CLUB T-SHIRT WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 500.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/e0b2xgfsgsg5lwo31kx1.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-resort-club-hoodie-black-1",
+    "name": "RESORT CLUB HOODIE BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 750.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ax4zbx8wykgz7zhwznlh.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-leather-wallet-light-blue",
+    "name": "LEATHER WALLET LIGHT BLUE",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Accesories",
+    "priceUsd": 380.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/bdjqiefm2z3ainmqt7z3.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-bandana-bi-fold-wallet-black",
+    "name": "MA BANDANA BI-FOLD WALLET BLACK",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Accesories",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/hw2ob52rcbsebukusohn.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-logo-printed-hollywood-hoodie-washed-black",
+    "name": "LOGO PRINTED HOLLYWOOD HOODIE WASHED BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 800.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/zmenehrgb5gmshwnknty.png",
+    "sizes": [
+      "M",
+      "XXL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-distressed-arts-district-sweatpants-black",
+    "name": "DISTRESSED ARTS DISTRICT SWEATPANTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/pwialucj4gqqae6qo43v.png",
+    "sizes": [
+      "S",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-always-on-point-track-pants-black",
+    "name": "ALWAYS ON POINT TRACK PANTS BLACK",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ye2c8phebvgc1ttf1tuz.png",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-skel-top-low-triple-black",
+    "name": "SKEL TOP LOW TRIPLE BLACK",
+    "brand": "AMIRI",
+    "category": "shoes",
+    "productType": "Sneakers",
+    "priceUsd": 600.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/juwtsacpxvhbnf8nz2fi.png",
+    "sizes": [
+      "41"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-chateau-logo-t-shirt-steel",
+    "name": "MA CHATEAU LOGO T-SHIRT STEEL",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 420.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/woa0tnzfzl9eiylwszx7.png",
+    "sizes": [
+      "M",
+      "L",
+      "XXL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-baroque-black-logo-sweatpants-relaxed",
+    "name": "BAROQUE BLACK LOGO SWEATPANTS RELAXED",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 450.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/ymtetkyv0ek4pqss9lig.png",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-boot-cut-indigo-denim-jeans",
+    "name": "BOOT CUT INDIGO DENIM JEANS",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/r0kxkjuwvwuhwgds3cp0.png",
+    "sizes": [
+      "32"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-carpenter-double-knee-blue-jeans",
+    "name": "CARPENTER DOUBLE KNEE BLUE JEANS",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Pantalones",
+    "priceUsd": 350.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/jj2nv3bfbfnuyjt1pqoe.png",
+    "sizes": [
+      "31"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-cityscape-knit-shirt",
+    "name": "CITYSCAPE KNIT SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camisas",
+    "priceUsd": 580.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/cfpsvr9lhf09utv9fzs3.png",
+    "sizes": [
+      "S"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-bleached-paisley-ma-silk-short-aqua",
+    "name": "BLEACHED PAISLEY MA SILK SHORT AQUA",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Shorts",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/bemlrvkg0vozcfonagqi.png",
+    "sizes": [
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-ma-logo-beanie-green",
+    "name": "MA LOGO BEANIE GREEN",
+    "brand": "AMIRI",
+    "category": "accessories",
+    "productType": "Accesories",
+    "priceUsd": 200.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/qv0nvniud3o9pb7ftl6p.png",
+    "sizes": [
+      "OS"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-paint-splatter-gradient-logo-print-silk-twill-bomber-jacket-1",
+    "name": "PAINT SPLATTER GRADIENT LOGO PRINT SILK TWILL BOMBER JACKET",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camperas",
+    "priceUsd": 650.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/uuejniyrmhhnyth2198n_20383001-3916-4bf7-b9ba-74eaa0aea0e8.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-leather-water-colour-shirt-1",
+    "name": "LEATHER WATERCOLOR SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Camisas",
+    "priceUsd": 850.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/rgduxkrmidvaoh5pyfru.png",
+    "sizes": [
+      "L"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-1976-hollywood-t-shirt",
+    "name": "1976 HOLLYWOOD T SHIRT",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Remeras",
+    "priceUsd": 300.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/rj71c1krwwzgf2i182t1.png",
+    "sizes": [
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  },
+  {
+    "slug": "amiri-art-districts-hoodie-white",
+    "name": "ART DISTRICTS HOODIE WHITE",
+    "brand": "AMIRI",
+    "category": "clothing",
+    "productType": "Men - Buzos",
+    "priceUsd": 400.0,
+    "image": "https://cdn.shopify.com/s/files/1/0955/5915/6023/files/qkcdrqzdm2nimrmovyxm.png",
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "quality": "G5",
+    "inStock": true,
+    "featured": false,
+    "color": "—"
+  }
+]
