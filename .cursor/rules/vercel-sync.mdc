@@ -1,0 +1,17 @@
+---
+description: Publicar cambios MINTX a producción (Vercel vía GitHub)
+alwaysApply: true
+---
+
+# MINTX — sincronizar con la web en Vercel
+
+La URL pública (ej. mintx-lime.vercel.app) **no** refleja archivos locales hasta un push a `main` y el redeploy de Vercel (~1–3 min).
+
+Cuando el usuario pida que algo quede en la web, al terminar cambios válidos:
+
+1. `npm run build` si tocaste código o catálogo.
+2. `npm run publish -- "mensaje claro del cambio"` (commit + push a `main`).
+
+No hagas push si el usuario pidió solo explicar o probar en local.
+
+El usuario puede tener `npm run sync` en otra terminal para publicar automático ~25s después de guardar.
