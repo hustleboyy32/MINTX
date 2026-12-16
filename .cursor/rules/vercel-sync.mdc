@@ -14,4 +14,4 @@ Cuando el usuario pida que algo quede en la web, al terminar cambios válidos:
 
 No hagas push si el usuario pidió solo explicar o probar en local.
 
-El usuario puede tener `npm run sync` en otra terminal para publicar automático ~25s después de guardar.
+El usuario puede tener `npm run sync` en otra terminal para publicar automático ~10s después de guardar.

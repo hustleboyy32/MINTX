@@ -7,14 +7,13 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
+import { inferBrand, sneakerPriceUsd } from "./sneaker-price-usd.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const IMPORT_ROOT = path.join(ROOT, "data/import/sneakers-stock");
 const OUT_JSON = path.join(ROOT, "data/sneakers-stock-products.json");
 const OUT_IMAGES = path.join(ROOT, "public/catalog/sneakers");
-
-const DEFAULT_PRICE_USD = Number(process.env.SNEAKER_DEFAULT_PRICE_USD) || 180;
 
 /** Talles EUR del Drive STOCK DISPONIBLE 👟 */
 const ALL_EUR_SIZES = [
@@ -43,27 +42,6 @@ function slugify(text) {
 function parseEur(sizeFolderName) {
   const m = sizeFolderName.match(/\((\d{2})eur/i);
   return m ? m[1] : null;
-}
-
-function inferBrand(modelName) {
-  const n = modelName.toLowerCase();
-  if (n.includes("amiri")) return "AMIRI";
-  if (n.includes("louis vuitton") || n === "lv") return "Louis Vuitton";
-  if (n.includes("dolce")) return "Dolce & Gabbana";
-  if (n.includes("jordan")) return "Jordan";
-  if (n.includes("adidas")) return "Adidas";
-  if (n.includes("new balance")) return "New Balance";
-  if (
-    n.includes("nike") ||
-    n.includes("air ") ||
-    n.includes("dunk") ||
-    n.includes("vapormax") ||
-    n.includes("shox") ||
-    n.includes("sb ")
-  ) {
-    return "Nike";
-  }
-  return modelName.split(" ")[0] ?? "Sneakers";
 }
 
 function extForBuffer(buf) {
@@ -154,7 +132,7 @@ const list = [...products.entries()]
       brand: p.brand,
       category: "shoes",
       productType: "Sneakers",
-      priceUsd: DEFAULT_PRICE_USD,
+      priceUsd: sneakerPriceUsd(p.brand, p.name),
       image: `/catalog/sneakers/${imageName}`,
       sizes: [...ALL_EUR_SIZES],
       sizeAvailability,

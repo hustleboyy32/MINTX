@@ -9,7 +9,7 @@ import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const WATCH_DIRS = ["src", "data", "public", "design"];
-const DEBOUNCE_MS = 25_000;
+const DEBOUNCE_MS = 10_000;
 
 let timer = null;
 let publishing = false;
@@ -46,7 +46,7 @@ function watchDir(rel) {
 }
 
 console.log(
-  "MINTX watch-sync — cada guardado publica a GitHub tras ~25s sin más cambios.",
+  "MINTX watch-sync — cada guardado publica a GitHub tras ~10s sin más cambios.",
 );
 console.log("Ctrl+C para detener.\n");
 

@@ -5,7 +5,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-2000-a648dcf0.jpg",
     "sizes": [
       "36",
@@ -41,7 +41,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-bonega-cb05fd0b.jpg",
     "sizes": [
       "36",
@@ -77,7 +77,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-campus-5b171e8b.jpg",
     "sizes": [
       "36",
@@ -113,7 +113,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-campus-00s-a48b802c.jpg",
     "sizes": [
       "36",
@@ -149,7 +149,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-jellyfish-7ac0608f.jpg",
     "sizes": [
       "36",
@@ -185,7 +185,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-superstars-88893925.jpg",
     "sizes": [
       "36",
@@ -221,7 +221,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-superstars-21400a03.jpg",
     "sizes": [
       "36",
@@ -257,7 +257,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-superstars-9805dfa0.jpg",
     "sizes": [
       "36",
@@ -293,7 +293,7 @@
     "brand": "Adidas",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/adidas-superstars-584a6436.jpg",
     "sizes": [
       "36",
@@ -329,7 +329,7 @@
     "brand": "AMIRI",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/amiri-076c31ae.webp",
     "sizes": [
       "36",
@@ -365,7 +365,7 @@
     "brand": "AMIRI",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/amiri-9dcba340.jpg",
     "sizes": [
       "36",
@@ -401,7 +401,7 @@
     "brand": "AMIRI",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/amiri-52825013.jpg",
     "sizes": [
       "36",
@@ -437,7 +437,7 @@
     "brand": "AMIRI",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/amiri-dc7b883d.jpg",
     "sizes": [
       "36",
@@ -473,7 +473,7 @@
     "brand": "Asics",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/asics-gel-1130-c98ca9d1.jpg",
     "sizes": [
       "36",
@@ -509,7 +509,7 @@
     "brand": "Dolce & Gabbana",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/dolce-and-gabbana-57d0e964.jpg",
     "sizes": [
       "36",
@@ -545,7 +545,7 @@
     "brand": "Dolce & Gabbana",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/dolce-and-gabbana-0b3d3d26.jpg",
     "sizes": [
       "36",
@@ -581,7 +581,7 @@
     "brand": "Dolce & Gabbana",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/dolce-gabbana-d97e83dc.jpg",
     "sizes": [
       "36",
@@ -617,7 +617,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-high-c701eef4.jpg",
     "sizes": [
       "36",
@@ -653,7 +653,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-high-dc2de3a6.jpg",
     "sizes": [
       "36",
@@ -689,7 +689,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-high-e2b53e5c.jpg",
     "sizes": [
       "36",
@@ -725,7 +725,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-high-241db2ab.jpg",
     "sizes": [
       "36",
@@ -761,7 +761,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-low-99195ca0.jpg",
     "sizes": [
       "36",
@@ -797,7 +797,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-low-9e679866.jpg",
     "sizes": [
       "36",
@@ -833,7 +833,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-low-fc0265ba.jpg",
     "sizes": [
       "36",
@@ -869,7 +869,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-mid-1c43a673.jpg",
     "sizes": [
       "36",
@@ -905,7 +905,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-mid-da0df7db.jpg",
     "sizes": [
       "36",
@@ -941,7 +941,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-mid-de0b087e.jpg",
     "sizes": [
       "36",
@@ -977,7 +977,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-mid-7d6a2900.jpg",
     "sizes": [
       "36",
@@ -1013,7 +1013,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-1-mid-4eb06d80.jpg",
     "sizes": [
       "36",
@@ -1049,7 +1049,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-11-low-7ed076a7.jpg",
     "sizes": [
       "36",
@@ -1085,7 +1085,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-3-4633a7b0.jpg",
     "sizes": [
       "36",
@@ -1121,7 +1121,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-3-75297468.jpg",
     "sizes": [
       "36",
@@ -1157,7 +1157,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-3-61643347.jpg",
     "sizes": [
       "36",
@@ -1193,7 +1193,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-4-3ebebc7a.jpg",
     "sizes": [
       "36",
@@ -1229,7 +1229,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-4-0d2a2bb9.jpg",
     "sizes": [
       "36",
@@ -1265,7 +1265,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-4-735c3438.jpg",
     "sizes": [
       "36",
@@ -1301,7 +1301,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-4-6a1e1b03.jpg",
     "sizes": [
       "36",
@@ -1337,7 +1337,7 @@
     "brand": "Jordan",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/jordan-retro-4-2025-9e887832.jpg",
     "sizes": [
       "36",
@@ -1373,7 +1373,7 @@
     "brand": "Louis Vuitton",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/louis-vuitton-2259d1e1.jpg",
     "sizes": [
       "36",
@@ -1409,7 +1409,7 @@
     "brand": "Louis Vuitton",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/louis-vuitton-3d5715cd.jpg",
     "sizes": [
       "36",
@@ -1445,7 +1445,7 @@
     "brand": "Louis Vuitton",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/louis-vuitton-c3e14033.jpg",
     "sizes": [
       "36",
@@ -1481,7 +1481,7 @@
     "brand": "New Balance",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/new-balance-550-344a4128.jpg",
     "sizes": [
       "36",
@@ -1517,7 +1517,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-force-1-e52786a1.jpg",
     "sizes": [
       "36",
@@ -1553,7 +1553,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-force-1-a89dc555.jpg",
     "sizes": [
       "36",
@@ -1589,7 +1589,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-force-1-1ab954e8.jpg",
     "sizes": [
       "36",
@@ -1625,7 +1625,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-force-1-54f56e82.avif",
     "sizes": [
       "36",
@@ -1661,7 +1661,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-force-1-9a83ba5b.jpg",
     "sizes": [
       "36",
@@ -1697,7 +1697,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-force-1-cfa64940.jpg",
     "sizes": [
       "36",
@@ -1733,7 +1733,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-1-4a3fd085.jpg",
     "sizes": [
       "36",
@@ -1769,7 +1769,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-1-18315111.jpg",
     "sizes": [
       "36",
@@ -1805,7 +1805,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-1-7973766b.jpg",
     "sizes": [
       "36",
@@ -1841,7 +1841,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-1-f7e2b2a3.jpg",
     "sizes": [
       "36",
@@ -1877,7 +1877,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-96-f2e1832c.jpg",
     "sizes": [
       "36",
@@ -1913,7 +1913,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-jewell-5b8b3b66.jpg",
     "sizes": [
       "36",
@@ -1949,7 +1949,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-jewell-f37f82b4.jpg",
     "sizes": [
       "36",
@@ -1985,7 +1985,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-jewell-4fe89d10.jpg",
     "sizes": [
       "36",
@@ -2021,7 +2021,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-muse-4074aaf3.jpg",
     "sizes": [
       "36",
@@ -2057,7 +2057,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-tn-528a7569.jpg",
     "sizes": [
       "36",
@@ -2093,7 +2093,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-tn-12eb9a12.jpg",
     "sizes": [
       "36",
@@ -2129,7 +2129,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-tn-7957e705.jpg",
     "sizes": [
       "36",
@@ -2165,7 +2165,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/air-max-tn-plus-5ec7e18d.jpg",
     "sizes": [
       "36",
@@ -2201,7 +2201,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/nike-p-6000-a8da9725.jpg",
     "sizes": [
       "36",
@@ -2237,7 +2237,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/nike-p-6000-ee6bacbb.jpg",
     "sizes": [
       "36",
@@ -2273,7 +2273,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/nike-shox-r4-7a0c5b70.jpg",
     "sizes": [
       "36",
@@ -2309,7 +2309,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/nike-shox-r4-b711f735.jpg",
     "sizes": [
       "36",
@@ -2345,7 +2345,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/nike-shox-r4-78ee591a.jpg",
     "sizes": [
       "36",
@@ -2381,7 +2381,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/sb-dunk-64a4cec2.jpg",
     "sizes": [
       "36",
@@ -2417,7 +2417,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/sb-dunk-e896823f.jpg",
     "sizes": [
       "36",
@@ -2453,7 +2453,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/sb-dunk-891168d9.jpg",
     "sizes": [
       "36",
@@ -2489,7 +2489,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/sb-dunk-aaf38120.jpg",
     "sizes": [
       "36",
@@ -2525,7 +2525,7 @@
     "brand": "Nike",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 100,
     "image": "/catalog/sneakers/vapormax-2-0-a6357f56.jpg",
     "sizes": [
       "36",
@@ -2558,10 +2558,10 @@
   {
     "slug": "stock-off-white-a476a7a6",
     "name": "OFF WHITE",
-    "brand": "Off",
+    "brand": "Off White",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/off-white-a476a7a6.jpg",
     "sizes": [
       "36",
@@ -2594,10 +2594,10 @@
   {
     "slug": "stock-off-white-664bf2a3",
     "name": "OFF WHITE",
-    "brand": "Off",
+    "brand": "Off White",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/off-white-664bf2a3.jpg",
     "sizes": [
       "36",
@@ -2630,10 +2630,10 @@
   {
     "slug": "stock-off-white-cca047f7",
     "name": "OFF WHITE",
-    "brand": "Off",
+    "brand": "Off White",
     "category": "shoes",
     "productType": "Sneakers",
-    "priceUsd": 180,
+    "priceUsd": 200,
     "image": "/catalog/sneakers/off-white-cca047f7.jpg",
     "sizes": [
       "36",
